@@ -92,7 +92,7 @@
 ### 🤝 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b"><img src="https://img.shields.io/badge/LinkedIn-Anurag%20Raghuwanshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/anurag-raghuwanshi-dev"><img src="https://img.shields.io/badge/LinkedIn-Anurag%20Raghuwanshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:anuragraghuwanshi077@gmail.com"><img src="https://img.shields.io/badge/Gmail-anuragraghuwanshi077-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/Anurag-Raghuwanshi"><img src="https://img.shields.io/badge/GitHub-Anurag--Raghuwanshi-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
